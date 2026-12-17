@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "@fastify/cors": "11.4.3",
-    "fastify": "5.12.8",
+    "fastify": "5.12.9",
     "mjml-core": "5.4.1",
     "mjml-preset-core": "5.4.1",
     "mjml-validator": "5.4.1"
